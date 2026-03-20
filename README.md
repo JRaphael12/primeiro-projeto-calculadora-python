@@ -57,4 +57,4 @@ python calculadora_git.py
 👨‍💻 Autor
 
 Desenvolvido por **João Raphael** 🚀
-Projeto voltado para prática e evolução em Python, com foco futuro em automação e análise de dados.
+Projeto voltado para prática e evolução em Python, com foco no desenvolvimento de lógica de programação e construção de aplicações.
