@@ -1,19 +1,22 @@
 import math
 
 
-# Vou fazer uma calculadora totalmente do zero e com tudo que aprendi ate agora
-print("""Bem vindo a calculadora!
-    Para cada número será feito uma operação.
-                    Menu
-                1 - Soma.
-                2 - Subtração.
-                3 - Divisão.
-                4 - Multiplicação.
-                5 - Potencia.
-                6 - Raiz quadrada.
-                7 - Porcetagem.
-                0 - Para sair.
-        """)
+# Vou fazer uma calculadora totalmente do zero e com tudo que aprendi até agora.
+
+#função menu, para apresentar as opções da calculadora.
+def menu():
+    print("""Bem vindo a calculadora!
+        Para cada número será feito uma operação.
+                        Menu
+                    1 - Soma.
+                    2 - Subtração.
+                    3 - Divisão.
+                    4 - Multiplicação.
+                    5 - Potencia.
+                    6 - Raiz quadrada.
+                    7 - Porcetagem.
+                    0 - Para sair.
+            """)
 
 #Função para fazer a soma
 
@@ -26,7 +29,7 @@ def subtracao(numeros):
     resultado = numeros[0]
     for numero in numeros[1:]:
         resultado = resultado - numero
-        print(f"Sua subtração deu: {resultado}")
+    print(f"Sua subtração deu: {resultado}")    
 
 #função para fazer a Divisão
 
@@ -35,9 +38,10 @@ def divisao(numeros):
     for numero in numeros[1:]:
         if numero == 0:
             print(f"Não pode dividir por zero")
+            return
         else:
             resultado = resultado / numero
-            print(f"Sua Divisão deu: {resultado}")
+    print(f"Sua Divisão deu: {resultado}")        
 
 #função multiplicação
 
@@ -45,7 +49,8 @@ def mult(numeros):
     resultado = numeros[0]
     for numero in numeros[1:]:
         resultado = resultado * numero
-        print(f"Sua multiplicação é: {resultado}")
+
+    print(f"Sua multiplicação é: {resultado}")    
     
 #Função da potencia
 def potencia(numero1, numero2):
@@ -65,6 +70,7 @@ def porcetagem(porcetagem, valor):
     print(f"A sua porcetagem e: {resultado}")
 
 while True:
+    menu()
     decisao = int(input("Selecione o calculo que deseja fazer:"))
     if decisao == 1:
         numeros_para_soma = []
@@ -131,7 +137,6 @@ while True:
         potencias = int(input("Digite a sua potencia:"))
         potencia(base,potencias)
     elif decisao == 6:
-    
         numero_para_raiz = int(input("Digite o número que para raiz:"))
         raiz(numero_para_raiz)
     elif decisao == 7:
